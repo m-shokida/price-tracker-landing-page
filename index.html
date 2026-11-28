@@ -6,14 +6,15 @@
     <title>PriceTracker For カーセンサー | 中古車の価格推移がわかる</title>
     <meta
       name="description"
-      content="カーセンサーの中古車詳細ページに価格推移グラフを追加するChrome拡張機能。"
+      content="カーセンサーの中古車詳細ページに価格推移グラフを追加するChrome拡張機能。使い方は解説動画でも紹介しています。"
     />
     <meta property="og:title" content="PriceTracker For カーセンサー" />
     <meta
       property="og:description"
-      content="カーセンサーの中古車詳細ページに価格推移グラフを追加するChrome拡張機能。"
+      content="カーセンサーの中古車詳細ページに価格推移グラフを追加するChrome拡張機能。使い方は解説動画でも紹介しています。"
     />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://i.ytimg.com/vi/97NJkaeXtkU/hqdefault.jpg" />
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body class="bg-paper font-sans text-ink antialiased">
@@ -30,36 +31,38 @@
         </svg>
         PriceTracker For カーセンサー
       </a>
-      <a href="https://x.com/pricetracker_jp" class="text-sm font-medium text-muted underline-offset-4 hover:text-ink hover:underline">
-        Xで値下げ情報を見る
+      <a
+        href="https://chromewebstore.google.com/detail/pricetracker-for-%E3%82%AB%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC/dedcajjpedfapngokbhmoifnhalpbmhc?hl=ja"
+        class="hidden rounded-lg border-2 border-ink px-4 py-2 text-sm font-bold transition-colors hover:bg-ink hover:text-white sm:inline-block"
+      >
+        Chromeに追加
       </a>
     </header>
 
     <main id="main">
-      <section class="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-10 sm:px-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:pt-16">
+      <!-- Hero: PriceTracker For カーセンサーとは -->
+      <section class="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-8 sm:px-8 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:pt-12">
         <div>
           <p class="text-sm font-semibold text-brand">カーセンサー向け Chrome拡張機能</p>
           <h1 class="mt-4 text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-            その中古車の価格推移、<br />ひと目でわかる。
+            <span class="block text-2xl text-brand sm:text-3xl">PriceTracker For カーセンサー</span>
+            <span class="mt-3 block">その中古車の価格推移、<br />ひと目でわかる。</span>
           </h1>
           <p class="mt-6 max-w-xl text-lg leading-relaxed text-pretty text-muted [word-break:auto-phrase]">
-            カーセンサーの中古車詳細ページに、価格推移グラフを追加。過去の支払総額がいつ、いくら変わったかを確認できます。
+            カーセンサーの中古車詳細ページに、価格推移グラフを追加するChrome拡張機能です。過去の支払総額がいつ、いくら変わったかを確認できます。
           </p>
           <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
             <a
               href="https://chromewebstore.google.com/detail/pricetracker-for-%E3%82%AB%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC/dedcajjpedfapngokbhmoifnhalpbmhc?hl=ja"
-              class="rounded-xl border-[3px] border-ink bg-brand px-6 py-3.5 font-bold text-white shadow-[4px_4px_0_var(--color-ink)] transition hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0_var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+              class="rounded-xl border-[3px] border-ink bg-brand px-7 py-4 text-lg font-bold text-white shadow-[4px_4px_0_var(--color-ink)] transition hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0_var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
             >
-              Chromeに追加する
+              無料でChromeに追加する
             </a>
-            <a href="#how" class="font-medium underline underline-offset-4 hover:text-brand">使い方を見る</a>
+            <a href="#video" class="font-medium underline underline-offset-4 hover:text-brand">解説動画を見る</a>
           </div>
         </div>
 
-        <figure class="relative mx-auto w-full max-w-md pb-2 pt-4">
-          <div class="absolute -inset-x-1 inset-y-0 -rotate-3 rounded-[2.5rem] bg-pop sm:-inset-x-6" aria-hidden="true"></div>
-          <div class="absolute -left-1 top-2 size-10 rounded-full bg-brand sm:-left-8" aria-hidden="true"></div>
-
+        <figure class="relative mx-auto w-full max-w-sm pt-4">
           <div class="relative rotate-2 transition-transform duration-300 motion-safe:hover:rotate-0">
             <div class="overflow-hidden rounded-2xl border-[3px] border-ink bg-surface p-2 shadow-[8px_8px_0_var(--color-ink)]">
               <img
@@ -71,88 +74,134 @@
                 class="h-auto w-full"
               />
             </div>
-            <svg viewBox="0 0 124 124" class="absolute -right-1 top-[29%] w-[31%] -rotate-[10deg] sm:-right-6" aria-hidden="true">
+            <svg viewBox="0 0 124 124" class="absolute -right-3 top-[29%] w-[34%] -rotate-[10deg] sm:-right-10" aria-hidden="true">
               <polygon points="118.0,60.0 105.8,70.5 112.3,85.2 96.7,89.3 96.2,105.3 80.4,102.3 72.9,116.5 60.0,107.0 47.1,116.5 39.6,102.3 23.8,105.3 23.3,89.3 7.7,85.2 14.2,70.5 2.0,60.0 14.2,49.5 7.7,34.8 23.3,30.7 23.8,14.7 39.6,17.7 47.1,3.5 60.0,13.0 72.9,3.5 80.4,17.7 96.2,14.7 96.7,30.7 112.3,34.8 105.8,49.5" transform="translate(4 4)" fill="#17212b" />
               <polygon points="118.0,60.0 105.8,70.5 112.3,85.2 96.7,89.3 96.2,105.3 80.4,102.3 72.9,116.5 60.0,107.0 47.1,116.5 39.6,102.3 23.8,105.3 23.3,89.3 7.7,85.2 14.2,70.5 2.0,60.0 14.2,49.5 7.7,34.8 23.3,30.7 23.8,14.7 39.6,17.7 47.1,3.5 60.0,13.0 72.9,3.5 80.4,17.7 96.2,14.7 96.7,30.7 112.3,34.8 105.8,49.5" fill="#ffd23f" stroke="#17212b" stroke-width="3" stroke-linejoin="round" />
               <text x="60" y="56" text-anchor="middle" font-size="17" font-weight="800" fill="#17212b">価格推移が</text>
               <text x="60" y="79" text-anchor="middle" font-size="20" font-weight="800" fill="#17212b">わかる!</text>
             </svg>
           </div>
-          <figcaption class="sr-only">画面例。価格は撮影時点のものです。</figcaption>
+          <figcaption class="mt-6 text-center text-sm text-muted">画面例。価格は撮影時点のものです。</figcaption>
         </figure>
       </section>
 
-      <section id="how" class="scroll-mt-8 border-y border-rule bg-surface">
-        <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8">
-          <h2 class="text-3xl font-bold tracking-tight">いつもの車探しに、グラフが加わるだけ</h2>
-          <ol class="mt-12 grid gap-10 md:grid-cols-3">
-            <li class="border-t-2 border-ink pt-5">
-              <p class="text-sm font-bold text-brand">STEP 1</p>
-              <h3 class="mt-2 text-xl font-bold">Chromeに追加</h3>
-              <p class="mt-3 leading-relaxed text-muted">Chromeウェブストアから拡張機能を追加します。</p>
-            </li>
-            <li class="border-t-2 border-ink pt-5">
-              <p class="text-sm font-bold text-brand">STEP 2</p>
-              <h3 class="mt-2 text-xl font-bold">詳細ページを開く</h3>
-              <p class="mt-3 leading-relaxed text-muted">カーセンサーで、気になる中古車の詳細ページを開きます。</p>
-            </li>
-            <li class="border-t-2 border-ink pt-5">
-              <p class="text-sm font-bold text-brand">STEP 3</p>
-              <h3 class="mt-2 text-xl font-bold">価格の動きを確認</h3>
-              <p class="mt-3 leading-relaxed text-muted">ページ内に挿入されたグラフで、過去の支払総額を確認します。</p>
-            </li>
-          </ol>
+      <!-- 動画: ずんだもん解説 -->
+      <section id="video" class="mx-auto max-w-6xl scroll-mt-8 px-5 pb-20 sm:px-8">
+        <div class="mx-auto max-w-3xl text-center">
+          <p class="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-surface px-4 py-1.5 text-sm font-bold">
+            <span class="size-2.5 rounded-full bg-brand" aria-hidden="true"></span>
+            解説動画
+          </p>
+          <h2 class="mt-5 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
+            動画でわかる<br /><span class="text-brand">PriceTracker For カーセンサー</span>
+          </h2>
+          <p class="mt-4 leading-relaxed text-muted">ずんだもんが、拡張機能の使い方を解説しています。</p>
         </div>
-      </section>
 
-      <section id="video" class="mx-auto max-w-6xl scroll-mt-8 px-5 py-20 sm:px-8">
-        <h2 class="text-3xl font-bold tracking-tight">ずんだもんが解説するPriceTracker For カーセンサー</h2>
-        <p class="mt-5 leading-relaxed text-muted">インストール方法から価格推移グラフの見方まで、動画でわかりやすく紹介しています。</p>
-        <div class="mt-10 overflow-hidden rounded-2xl border-[3px] border-ink bg-ink shadow-[8px_8px_0_var(--color-ink)]">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/97NJkaeXtkU"
-            title="ずんだもんが解説するPriceTracker For カーセンサー"
-            class="aspect-video w-full"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-          ></iframe>
+        <div class="relative mx-auto mt-12 max-w-5xl">
+          <div class="absolute -inset-x-2 -inset-y-3 -rotate-1 rounded-[2.5rem] bg-pop sm:-inset-x-6 sm:-inset-y-5" aria-hidden="true"></div>
+          <div class="absolute -left-2 -top-5 size-12 rounded-full bg-brand sm:-left-8 sm:-top-8 sm:size-16" aria-hidden="true"></div>
+          <div class="relative overflow-hidden rounded-2xl border-[3px] border-ink bg-ink shadow-[8px_8px_0_var(--color-ink)]">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/97NJkaeXtkU"
+              title="ずんだもんが解説するPriceTracker For カーセンサー"
+              class="aspect-video w-full"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
         </div>
-        <p class="mt-6 text-sm">
+
+        <p class="mt-10 text-center">
           <a href="https://www.youtube.com/watch?v=97NJkaeXtkU" class="font-medium underline underline-offset-4 hover:text-brand">YouTubeで見る</a>
         </p>
       </section>
 
-      <section class="mx-auto grid max-w-6xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-2">
-        <div>
-          <h2 class="text-3xl font-bold tracking-tight">値下げ情報はXでも</h2>
-          <p class="mt-5 leading-relaxed text-muted">
+      <!-- 機能 -->
+      <section class="border-y border-rule bg-surface">
+        <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+          <p class="text-sm font-bold text-brand">動画で見たグラフが、そのまま</p>
+          <h2 class="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">いつもの詳細ページに、<br />価格の歴史が加わる</h2>
+          <ul class="mt-12 grid gap-10 md:grid-cols-3">
+            <li class="flex flex-col gap-4">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full border-2 border-ink bg-pop font-bold" aria-hidden="true">1</span>
+              <div>
+                <h3 class="text-lg font-bold">支払総額の推移をグラフで</h3>
+                <p class="mt-1 leading-relaxed text-muted">過去の支払総額が、いつ・いくら変わったかをひと目で確認できます。</p>
+              </div>
+            </li>
+            <li class="flex flex-col gap-4">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full border-2 border-ink bg-pop font-bold" aria-hidden="true">2</span>
+              <div>
+                <h3 class="text-lg font-bold">値下げのクセが見える</h3>
+                <p class="mt-1 leading-relaxed text-muted">段階的に下がっている車なのか、ずっと同じ価格なのか。買いどきを考える材料になります。</p>
+              </div>
+            </li>
+            <li class="flex flex-col gap-4">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full border-2 border-ink bg-pop font-bold" aria-hidden="true">3</span>
+              <div>
+                <h3 class="text-lg font-bold">操作はいらない</h3>
+                <p class="mt-1 leading-relaxed text-muted">詳細ページを開くだけで、グラフがページ内に自動で表示されます。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 使い方 -->
+      <section id="how" class="mx-auto max-w-6xl scroll-mt-8 px-5 py-20 sm:px-8">
+        <h2 class="text-3xl font-bold tracking-tight">はじめ方は、3ステップ</h2>
+        <ol class="mt-12 grid gap-10 md:grid-cols-3">
+          <li class="border-t-2 border-ink pt-5">
+            <p class="text-sm font-bold text-brand">STEP 1</p>
+            <h3 class="mt-2 text-xl font-bold">Chromeに追加</h3>
+            <p class="mt-3 leading-relaxed text-muted">Chromeウェブストアから拡張機能を追加します。</p>
+          </li>
+          <li class="border-t-2 border-ink pt-5">
+            <p class="text-sm font-bold text-brand">STEP 2</p>
+            <h3 class="mt-2 text-xl font-bold">詳細ページを開く</h3>
+            <p class="mt-3 leading-relaxed text-muted">カーセンサーで、気になる中古車の詳細ページを開きます。</p>
+          </li>
+          <li class="border-t-2 border-ink pt-5">
+            <p class="text-sm font-bold text-brand">STEP 3</p>
+            <h3 class="mt-2 text-xl font-bold">価格の動きを確認</h3>
+            <p class="mt-3 leading-relaxed text-muted">ページ内に挿入されたグラフで、過去の支払総額を確認します。</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- X / データ -->
+      <section class="mx-auto grid max-w-6xl gap-6 px-5 pb-20 sm:px-8 lg:grid-cols-2">
+        <div class="rounded-2xl border-2 border-ink bg-surface p-8">
+          <h2 class="text-2xl font-bold tracking-tight">値下げ情報はXでも</h2>
+          <p class="mt-4 leading-relaxed text-muted">
             PriceTrackerが検知した価格下落の情報を、主にXで発信しています。
           </p>
           <a
             href="https://x.com/pricetracker_jp"
-            class="mt-6 inline-block rounded-lg border border-ink px-5 py-3 font-bold transition-colors hover:bg-ink hover:text-white"
+            class="mt-6 inline-block rounded-lg border-2 border-ink px-5 py-3 font-bold transition-colors hover:bg-ink hover:text-white"
           >
             @pricetracker_jp をフォロー
           </a>
         </div>
-        <div>
-          <h2 class="text-3xl font-bold tracking-tight">データの扱い</h2>
-          <p class="mt-5 leading-relaxed text-muted">
+        <div class="rounded-2xl border-2 border-ink bg-surface p-8">
+          <h2 class="text-2xl font-bold tracking-tight">データの扱い</h2>
+          <p class="mt-4 leading-relaxed text-muted">
             デベロッパーは、お客様のデータを収集・使用しないことをChromeウェブストアで表明しています。第三者への販売も行いません。
           </p>
         </div>
       </section>
 
+      <!-- 最終CTA -->
       <section class="bg-brand-tint">
-        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6 px-5 py-14 sm:px-8">
+        <div class="mx-auto flex max-w-6xl flex-col items-center gap-6 px-5 py-16 text-center sm:px-8">
           <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">次に見る一台から、価格の動きを確認</h2>
           <a
             href="https://chromewebstore.google.com/detail/pricetracker-for-%E3%82%AB%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC/dedcajjpedfapngokbhmoifnhalpbmhc?hl=ja"
-            class="rounded-xl border-[3px] border-ink bg-brand px-6 py-3.5 font-bold text-white shadow-[4px_4px_0_var(--color-ink)] transition hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0_var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+            class="rounded-xl border-[3px] border-ink bg-brand px-7 py-4 text-lg font-bold text-white shadow-[4px_4px_0_var(--color-ink)] transition hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0_var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
           >
-            Chromeに追加する
+            無料でChromeに追加する
           </a>
         </div>
       </section>
